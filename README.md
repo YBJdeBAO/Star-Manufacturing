@@ -1,14 +1,16 @@
 # Star Manufacturing
 
+🌐 **Language:** English | [中文](README.zh-CN.md)
+
 An interactive browser artwork built with HTML5 Canvas and MediaPipe Hands. The page turns a pinch gesture into falling stars: pinch your thumb and index finger to create a star, watch it splash into a soft water surface, and move your fingertip to stir the growing pile.
 
 Mouse input is also supported, so the page remains usable even when camera access is unavailable.
 
-## Live Demo
+## 🚀 Live Demo
 
 https://ybjdebao.github.io/Star-Manufacturing/
 
-## Features
+## ✨ Features
 
 - Hand tracking with MediaPipe Hands.
 - Pinch-to-create interaction using thumb and index fingertip distance.
@@ -19,7 +21,7 @@ https://ybjdebao.github.io/Star-Manufacturing/
 - Mouse fallback: click to create stars and move the cursor to stir them.
 - Star color picker with multiple soft color presets.
 
-## How to Use
+## 🖐️ How to Use
 
 1. Open the live demo.
 2. Allow camera access when the browser asks for permission.
@@ -36,7 +38,7 @@ Mouse controls:
 | Stir stars | Move the mouse near the stars |
 | Change color | Use the top-left color panel |
 
-## Local Development
+## 🛠️ Local Development
 
 Camera access normally requires a secure context. `localhost` is treated as secure by modern browsers, so serving the page locally is recommended.
 
@@ -50,7 +52,7 @@ Then open:
 http://localhost:8000
 ```
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 .
@@ -58,20 +60,20 @@ http://localhost:8000
 │   └── workflows/
 │       └── static.yml
 ├── index.html
-└── README.md
+├── README.md
+└── README.zh-CN.md
 ```
 
-## Technical Notes
+## 🧩 Technical Notes
 
 - MediaPipe Hands and Camera Utils are loaded from jsDelivr.
 - Canvas 2D handles all visual rendering.
 - The app tracks index fingertip position, fingertip velocity, pinch state, star particles, splash particles, and water animation state.
 - No backend, database, package manager, or build process is required.
 
-## Browser Requirements
+## 🌐 Browser Requirements
 
 - A recent version of Chrome, Edge, or Safari is recommended.
 - Camera interaction requires browser camera permission.
 - The page needs internet access to load MediaPipe scripts from the CDN.
 - Mouse fallback works without a camera.
-
